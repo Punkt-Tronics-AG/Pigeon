@@ -40,3 +40,7 @@ sample-videos/
 /key/*
 # APK output directory produced by the release build
 app/playProd/
+
+# Local-only agent instructions
+PIGEON_GUIDELINES.md
+.github/copilot-instructions.md
